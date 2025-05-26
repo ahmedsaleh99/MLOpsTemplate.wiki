@@ -428,3 +428,29 @@ For Jenkins to communicate Via SSL with GitLab we need to add GitLab certificate
 ```
 sudo keytool -import -trustcacerts -keystore /usr/lib/jvm/java-21-openjdk-amd64/lib/security/cacerts -storepass changeit -noprompt -alias gitlab -file /etc/gitlab/ssl/gitlab.crt  
 ```
+
+## Additional Resources and Acknowledgements
+
+### 🔗 Useful Links
+
+- [HomeLab Series](https://youtu.be/OVr2G_OyV14?si=Yrth-7B8DNeaige6)
+- [Understanding PKI and CA](https://smallstep.com/blog/everything-pki/)
+- [GitLab Installation Guide (Official)](https://about.gitlab.com/install/#ubuntu)
+- [Jenkins Installation Guide](https://www.jenkins.io/doc/book/installing/)
+- [Step CA Documentation](https://smallstep.com/docs/step-ca/)
+- [Step CLI Installation](https://smallstep.com/docs/step-cli/installation/)
+- [Step CA Docker Hub](https://hub.docker.com/r/smallstep/step-ca)
+- [GitLab Account Management](https://docs.gitlab.com/user/profile/account/create_accounts/)
+- [Enable HTTPS in Jenkins](https://www.baeldung.com/ops/jenkins-enable-https)
+
+### 🙏 Acknowledgements
+
+This guide is inspired by official documentation and open-source communities around GitLab, Jenkins, and Smallstep. Special thanks to:
+- [sass drew](https://www.youtube.com/@sassdrew8141) for his wonderful Youtube course about [HomeLab Series](https://youtu.be/OVr2G_OyV14?si=Yrth-7B8DNeaige6).
+- [Mike Malone](https://www.linkedin.com/in/mmalone/) for his great article about [Understanding PKI and CA](https://smallstep.com/blog/everything-pki/)
+- [baeldung](https://www.baeldung.com/authors) for their article about [Enable HTTPS in Jenkins](https://www.baeldung.com/ops/jenkins-enable-https)
+- [GitLab team](https://about.gitlab.com/company/team/) for their excellent CE product and thorough documentation.
+- [Smallstep](https://smallstep.com/about/) team for their open-source PKI tools and educational content.
+- [Jenkins](https://www.jenkins.io/) contributors and maintainers for their robust CI/CD ecosystem.
+- The broader DevOps and self-hosting community for sharing configurations, solutions, and best practices.
+

@@ -30,7 +30,7 @@ In the following sections, we’ll walk through the installation and configurati
 
 ## Prerequisites
 
-* A machine running Ubuntu 20.04 with a static IP address
+* A machine running Ubuntu with a static IP address
 * Root or sudo access
 * Domain or subdomain pointing to the server, in my case, it is engagesrv1.lutz.louisville.edu
 

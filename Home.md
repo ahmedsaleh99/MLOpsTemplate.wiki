@@ -1,4 +1,4 @@
-# Setting Up a Secure, Self-Hosted DevOps Stack on Ubuntu 20.04
+# Setting Up a Secure, Self-Hosted DevOps Stack on Ubuntu
 
 If you're a researcher working in a lab that regularly develops software, such as in computer vision, language modeling, or deep learning, having a professional development environment is essential. In this tutorial, I’ll guide you through setting up a secure, fully self-hosted development stack that enhances reproducibility and collaboration—key aspects of modern research workflows using GitLab Community Edition (CE), Jenkins, and Step CA, all on a local Ubuntu 20.04 machine with a static IP address.
 

@@ -383,7 +383,7 @@ sudo cp jenkins.jks /var/lib/jenkins/
 sudo chown jenkins:jenkins /var/lib/jenkins/jenkins.jks
 ```
 
-**In order to set up Jenkins with SSL, we need to use an HTTPS *************keystore*************, an HTTPS port, and a password**. Let’s use the variables in the */etc/systemd/system/jenkins.service* file to set each:
+**In order to set up Jenkins with SSL, we need to use an HTTPS *************keystore*************, an HTTPS port, and a password**. Let’s use the variables in the */lib/systemd/system/jenkins.service* file to set each:
 
 Find the following variables, uncomment, and update their values to:
 
@@ -407,7 +407,7 @@ sudo ufw allow 8443
 Jenkins should now be accessible at:
 
 ```
-https://engagesrv1.lutz.louisville.edu:844
+https://engagesrv1.lutz.louisville.edu:8443
 ```
 
 #### 2.5 To check the HTTPS status from PS:

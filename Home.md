@@ -148,8 +148,8 @@ docker run --restart=always -it -v step:/home/step \
     -e "DOCKER_STEPCA_INIT_REMOTE_MANAGEMENT=true" \
     smallstep/step-ca
 ```
-
-👉 Note the CA fingerprint (SHA256), the remote management super admin username, and the remote management password in the output. Make sure you save this information in a secure location, we will need it later. 
+👉 **Save** the username, password, and fingerprint in your password chain, like Apple or Google passwords, you will need them later when you create new certificates.
+👉 Note the **CA fingerprint** (SHA256), the remote management super admin **username**, and the remote **management password** in the output. Make sure you save this information in a secure location. We will need it later. 
 
 ### 2. Install Step CLI on the host environment and install the root CA certificate into the host's trust store.
 
@@ -206,7 +206,7 @@ Your CA is ready for use.
 Now that your Step CA is running and trusted by the host environment, you can issue a TLS certificate for your GitLab domain and configure GitLab to use it.
 
 #### a. Issue a certificate with Step CLI
-
+👉 **Note** you will be prompted with the "Please enter the password to decrypt the provisioner key"; you should have saved the password from the first step when you run the Docker image for the first time.
 Replace `engagesrv1.lutz.louisville.edu` with your own domain if different:
 
 ```
@@ -280,7 +280,7 @@ step ca bootstrap --ca-url https://engagesrv1.lutz.louisville.edu:9000 --fingerp
 
 ```
 
-Now, restart your browser  and navigate to `https://engagesrv1.lutz.louisville.edu`. You should see the GitLab login page load over a secure HTTPS connection. Most browsers will display a **lock icon (🔒)** in the address bar, indicating that the connection is encrypted.
+Now, restart your browser and navigate to `https://engagesrv1.lutz.louisville.edu`. You should see the GitLab login page load over a secure HTTPS connection. Most browsers will display a **lock icon (🔒)** in the address bar, indicating that the connection is encrypted.
 
 ### To check the HTTPS status from PS:
 

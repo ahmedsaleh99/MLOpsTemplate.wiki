@@ -149,6 +149,7 @@ docker run --restart=always -it -v step:/home/step \
     smallstep/step-ca
 ```
 👉 **Save** the username, password, and fingerprint in your password chain, like Apple or Google passwords, you will need them later when you create new certificates.
+
 👉 Note the **CA fingerprint** (SHA256), the remote management super admin **username**, and the remote **management password** in the output. Make sure you save this information in a secure location. We will need it later. 
 
 ### 2. Install Step CLI on the host environment and install the root CA certificate into the host's trust store.

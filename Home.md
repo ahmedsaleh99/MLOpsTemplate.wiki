@@ -141,7 +141,7 @@ su - ${USER}
 To initialize your PKI, on your Docker host, run:
 
 ```
-docker run --restart=always -it -v step:/home/step \
+docker run --restart=always -it --name step-ca  -v step:/home/step \
     -p 9000:9000 \
     -e "DOCKER_STEPCA_INIT_NAME=Smallstep" \
     -e "DOCKER_STEPCA_INIT_DNS_NAMES=localhost,$(hostname -f)" \

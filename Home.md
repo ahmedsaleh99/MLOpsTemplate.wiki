@@ -202,6 +202,34 @@ Output:
 ```
 
 Your CA is ready for use.
+### Updating Step CA Provisioner Certificate Duration
+
+The following command updates the certificate duration limits for the `admin` provisioner in Step CA:
+
+```bash
+step ca provisioner update admin \
+    --x509-default-dur=168h \
+    --x509-min-dur=5m \
+    --x509-max-dur=12000h
+```
+**Explanation of parameters:**
+
+- `admin` → Name of the provisioner being updated.
+
+- `--x509-default-dur=168h` → Sets the default certificate validity to 168 hours (7 days) when issuing new certificates.  
+  ⚠️ *Hint: If not specified, the default validity period is 24 hours.*
+
+- `--x509-min-dur=5m` → Sets the minimum certificate duration to 5 minutes.
+
+- `--x509-max-dur=12000h` → Sets the maximum certificate duration to 12,000 hours (~1.37 years). Certificates requested longer than this will be rejected.
+
+**Notes:**
+- **Default CA validity is 24 hours** if you don’t override it.
+- The command will prompt for the provisioner password to decrypt the provisioner key.
+- After updating, certificates issued by this provisioner can have durations within the specified range.
+- Make sure Step CA is running and you are using the correct provisioner name.
+
+
 
 ### 3. Adding a certificate to Gitlab:
 
